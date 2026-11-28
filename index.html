@@ -734,6 +734,7 @@
       /* Mobile section tab bar (stands in for the top nav on small screens) */
       .tab-bar { display: none; }
       @media (max-width: 1020px) {
+        .wrap { padding: 0 44px; }
         .topbar { display: none; }
         .tab-bar {
           display: flex; gap: 8px; position: sticky; top: 0; z-index: 60;
@@ -1192,6 +1193,35 @@
         </div>
       </section>
 
+      <!-- Areas we serve -->
+      <section class="wrap" id="areas" aria-labelledby="areas-h">
+        <div class="sec-head rv">
+          <span class="sec-label">Where we serve</span>
+          <h2 id="areas-h">Areas we <em>serve</em></h2>
+          <p>Quality rental homes across Washington County and the Mon Valley. Donora is leasing now, Charleroi is next, and voucher holders are welcome in every town we serve.</p>
+        </div>
+        <div class="feature-list" style="margin-top:0;">
+          <article class="feature rv">
+            <span class="f-num">Donora</span>
+            <h3><a href="/donora/" style="text-decoration:none;">Donora</a></h3>
+            <p>Apartments for rent in Donora, with a renovated 2 bed home available now and a 1 bed waitlist open.</p>
+            <p style="margin-top:18px;"><a class="btn btn-line" href="/donora/">Explore Donora rentals</a></p>
+          </article>
+          <article class="feature rv rv-d1">
+            <span class="f-num">Charleroi</span>
+            <h3><a href="/charleroi/" style="text-decoration:none;">Charleroi</a></h3>
+            <p>Homes for rent in Charleroi are coming soon. Join the waitlist and be first to hear when they open.</p>
+            <p style="margin-top:18px;"><a class="btn btn-line" href="/charleroi/">Explore Charleroi rentals</a></p>
+          </article>
+          <article class="feature rv rv-d2">
+            <span class="f-num">County</span>
+            <h3><a href="/washington-county/" style="text-decoration:none;">Washington County</a></h3>
+            <p>See every area Better Living serves across Washington County and the Mon Valley, all in one place.</p>
+            <p style="margin-top:18px;"><a class="btn btn-line" href="/washington-county/">Explore Washington County</a></p>
+          </article>
+        </div>
+      </section>
+
       <!-- Our Work preview -->
       <div class="work-sec" id="work">
         <div class="tile-strip" aria-hidden="true"></div>
@@ -1432,6 +1462,7 @@
     <footer>
       <div class="wrap f-in">
         <span><span class="f-brand">Better Living</span> · Quality rental homes across Washington County, PA</span>
+        <span><a href="/donora/">Donora</a> · <a href="/charleroi/">Charleroi</a> · <a href="/washington-county/">Washington County</a></span>
         <span>Call or text <a href="tel:+17866304034">(786) 630-4034</a></span>
       </div>
     </footer>
